@@ -1,4 +1,4 @@
-# Deployment on DigitalOcean
+# Deployment on a DigitalOcean Droplet
 
 Be sure you have registered an ssh public key in your account
 
