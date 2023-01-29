@@ -3,7 +3,8 @@
 Be sure you have registered an ssh public key in your account
 
 ### Droplet
-- choose a docker image instead of an OS
+- create a new droplet
+- choose docker on ubuntu as a docker image for starting
 - choose whatever plan is needed
 - create the droplet
 
