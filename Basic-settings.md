@@ -5,7 +5,7 @@ Rename 'project_' into something more apropriate, then search and change
  the word 'project_' in a few files:
 - manage.py
 - settings.py
-- configs/entrypoint.sh (the gunicorn command)
+- configs/entrypoint.sh (the uwsgi command)
 
 Use `dependencies_pip.txt` to create the environment, and then pip freeze it
 to `requirements.txt`.
