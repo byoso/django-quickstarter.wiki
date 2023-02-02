@@ -29,11 +29,13 @@ DB_IS_POSTGRESQL=0
 # set 0: the emails sent will be emulated in console
 EMAIL_IS_CONFIGURED=0
 ```
-**About DEBUG**: when ON, the statics are served by django itself, not suitable
-for production. when OFF, the statics are served by Nginx, then, on the port
-used by nginx (here by default 80). So, when testing your app with DEBUG=0,
-no static will appear on port 8000, just change the port in the browser to 80.
+#### About DEBUG
 
+when ON (1) Dev mode:
+- locally within docker-compose: the site is served by gunicorn only on 0.0.0.0:8000, so, no statics !
+- locally with ./manage.py runserver: it works normally with the dev server from django (normal way in dev)
+when OFF (0) Production mode:
+- the statics are served by nginx, throught uWSGI instead of gunicorn, it is not supposed to be used in dev.
 
 The other settings are quite self-explainatory.
 
