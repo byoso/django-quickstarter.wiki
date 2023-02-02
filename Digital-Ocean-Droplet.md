@@ -41,9 +41,11 @@ Copy this output and add it in your github account as a new ssh key.
 cd /home/<username>
 git clone git@github.com:<your/project>.git
 cd <project>
+
 nano .env
 # modify the settings, change the passwords, etc... Save and exit nano
-sudo apt install docker-compose   # if not already installed
+
+sudo apt install docker-compose   # only if not already installed
 
 # enable HTTPS
 docker-compose run --rm certbot /opt/certify-init.sh
@@ -52,10 +54,7 @@ docker-compose run --rm certbot /opt/certify-init.sh
 docker-compose up -d
 
 # once it is up, you can check in your browser at the
-# site's IP, it works !
-# then stop that with ctrl+c, wait until it is all stoped
-
-docker-compose up -d
+# site's adress, it works ! (not IP, it wont be https)
 ```
 
 Done ! Your site is online ! Congratz !
