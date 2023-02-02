@@ -28,12 +28,16 @@ DB_IS_POSTGRESQL=0
 # used by your web site like a "no-replay@my_site.com"
 # set 0: the emails sent will be emulated in console
 EMAIL_IS_CONFIGURED=0
+# Set SSL=1 in production only, so nginx will automatically get a SSL certificate if other settings:
+# ACME_DEFAULT_EMAIL, SITE_IP, DOMAIN, ALLOWED_HOSTS are correctly set, and the server provider too.
+SSL=0
 ```
 #### About DEBUG
 
 when ON (1) Dev mode:
 - locally within docker-compose: the site is served by gunicorn only on 0.0.0.0:8000, so, no statics !
 - locally with ./manage.py runserver: it works normally with the dev server from django (normal way in dev)
+
 when OFF (0) Production mode:
 - the statics are served by nginx, throught uWSGI instead of gunicorn, it is not supposed to be used in dev.
 
