@@ -44,7 +44,12 @@ cd <project>
 nano .env
 # modify the settings, change the passwords, etc... Save and exit nano
 sudo apt install docker-compose   # if not already installed
-docker-compose up --build
+
+# enable HTTPS
+docker-compose run --rm certbot /opt/certify-init.sh
+
+# then run the server for good
+docker-compose up -d
 
 # once it is up, you can check in your browser at the
 # site's IP, it works !
