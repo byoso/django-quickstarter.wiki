@@ -26,7 +26,7 @@ exit
 Now you should be able to connect with: `ssh <username>@IP_OF_THE_DROPLET`,
 do it.
 
-""" Allow the server to conect your github
+### Allow the server to conect your github
 
 Then you will need new ssh keys to connect to github from this server
 ```
