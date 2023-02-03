@@ -60,7 +60,7 @@ docker-compose up -d
 Done ! Your site is online ! Congratz !
 
 
-## SSL Certificat renewal
+## SSL Certificate renewal
 
 ### Manually
 
