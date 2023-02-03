@@ -28,7 +28,7 @@ do it.
 
 ### Allow the server to connect to your github
 
-Then you will need new ssh keys to connect to github from this server
+You will need new ssh keys to connect to github from this server
 ```
 cd /home/<username>
 ssh-keygen -t ed25519 -C <email_used_for_your_github_account@example.com>
