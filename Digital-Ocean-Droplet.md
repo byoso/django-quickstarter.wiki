@@ -68,4 +68,23 @@ Connect to the server with ssh, then within the root directory of the project:
 ```
 docker-compose run --rm certbot sh -c "certbot renew"
 ```
+### Automatic with a crontab
 
+Connect to the server with ssh.
+
+Edit "renew_certificate_cron.sh" to change the directories names to your own structure.
+
+Make sure that "renew_certificate_cron.sh" is executable
+```
+chmod +x renew_certificate_cron.sh
+```
+
+Open a crontab
+```
+crontab -e
+```
+then use the follwoing code, with of course the real directories names
+```
+0 0 * * 6 bash /home/user/project_/renew_certificate_cron.sh
+```
+That's it :)
