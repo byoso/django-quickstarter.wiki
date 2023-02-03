@@ -32,7 +32,7 @@ You will need new ssh keys to connect to github from this server
 ```
 cd /home/<username>
 ssh-keygen -t ed25519 -C <email_used_for_your_github_account@example.com>
-cat id_ed25519.pub
+cat .ssh/id_ed25519.pub
 
 # some output...
 ```
