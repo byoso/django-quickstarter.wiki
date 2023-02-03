@@ -59,3 +59,13 @@ docker-compose up -d
 
 Done ! Your site is online ! Congratz !
 
+
+## SSL Certificat renewal
+
+### Manually
+
+Connect to the server with ssh, then within the root directory of the project:
+```
+docker-compose run --rm certbot sh -c "certbot renew"
+```
+
