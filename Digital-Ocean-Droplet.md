@@ -62,10 +62,12 @@ Done ! Your site is online ! Congratz !
 ## SSL Certificate renewal
 
 ### First
+While docker-compose is already up -d:
 ```
 docker-compose run --rm certbot /opt/certify-init.sh
+docker-compose down
 
-# then run the server for good
+# then run the server again for good
 docker-compose up -d
 ```
 
