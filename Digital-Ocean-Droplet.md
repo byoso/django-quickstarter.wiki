@@ -52,6 +52,13 @@ sudo apt install docker-compose   # only if not already installed
 # then run the server
 docker-compose up -d
 
+# then get the ssl certificate
+docker-compose run --rm certbot /opt/certify-init.sh
+docker-compose down
+
+# then run the server again for good
+docker-compose up -d
+
 # once it is up, you can check in your browser at the
 # site's adress, it works ! (not IP, it wont be https)
 ```
@@ -60,16 +67,6 @@ Done ! Your site is online ! Congratz !
 
 
 ## SSL Certificate renewal
-
-### First
-While docker-compose is already up -d:
-```
-docker-compose run --rm certbot /opt/certify-init.sh
-docker-compose down
-
-# then run the server again for good
-docker-compose up -d
-```
 
 ### Manually
 
