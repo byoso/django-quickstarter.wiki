@@ -49,10 +49,7 @@ nano .env
 
 sudo apt install docker-compose   # only if not already installed
 
-# enable HTTPS
-docker-compose run --rm certbot /opt/certify-init.sh
-
-# then run the server for good
+# then run the server
 docker-compose up -d
 
 # once it is up, you can check in your browser at the
@@ -63,6 +60,14 @@ Done ! Your site is online ! Congratz !
 
 
 ## SSL Certificate renewal
+
+### First
+```
+docker-compose run --rm certbot /opt/certify-init.sh
+
+# then run the server for good
+docker-compose up -d
+```
 
 ### Manually
 
